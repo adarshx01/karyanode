@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0005
+
+Applicant Name: Mahesh Tiwari
+Aadhaar / ID: AAD32796763
+Phone: 9337976736
+District (Form): Nashik
+District (Attachment): Patna  ← CONFLICT
+Category: fire
+Amount: Rs. 60,597
+Date of Incident: 05-05-2026

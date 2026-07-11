@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0008
+Date: 04-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Kavita Tiwari
+Father's Name: Sh. Ramesh Tiwari
+Aadhaar / ID: AAD48904445
+Phone: 9529814599
+Address: Village 172, Mysuru District
+District: Mysuru
+State: Bihar
+Pincode: 928215
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: house_damage
+Date of Incident: 04-02-2026
+Brief Description: Our crops/property were severely damaged due to fire in Mysuru.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 166,633
+Bank Account: 64770281224
+IFSC Code: SBIN0005109
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Kavita Tiwari
+Date: 10-07-2026

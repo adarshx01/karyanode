@@ -1,0 +1,18 @@
+{
+  "total": 5,
+  "generated_at": "2026-07-11T16:39:08.617639",
+  "breakdown": {
+    "complete": 4,
+    "incomplete": 2,
+    "csv": 0,
+    "duplicate": 1,
+    "conflicting": 0
+  },
+  "files": [
+    "data\\synthetic_cases\\case_001_incomplete.txt",
+    "data\\synthetic_cases\\case_002_duplicate.txt",
+    "data\\synthetic_cases\\case_003_complete.txt",
+    "data\\synthetic_cases\\case_004_complete.txt",
+    "data\\synthetic_cases\\case_005_incomplete.txt"
+  ]
+}

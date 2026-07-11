@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0028
+Date: 06-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Dinesh Gupta
+Father's Name: Sh. Sunita Gupta
+Aadhaar / ID: AAD87255204
+Phone: 9234412508
+Address: Village 160, Kolhapur District
+District: Kolhapur
+State: Andhra Pradesh
+Pincode: 422957
+
+SECTION B — DISASTER DETAILS
+Category: earthquake
+Type of Damage: crop_damage
+Date of Incident: 02-05-2026
+Brief Description: Our crops/property were severely damaged due to earthquake in Kolhapur.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 101,254
+Bank Account: 11346586854
+IFSC Code: SBIN0009197
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Dinesh Gupta
+Date: 08-07-2026

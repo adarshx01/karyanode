@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0007
+
+Applicant Name: Sunita Sharma
+Aadhaar / ID: AAD23057208
+Phone: 9952055262
+District (Form): Mysuru
+District (Attachment): Indore  ← CONFLICT
+Category: cyclone
+Amount: Rs. 66,808
+Date of Incident: 22-06-2026

@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0010
+Date: 04-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Pooja Yadav
+Father's Name: Sh. Sohan Yadav
+Aadhaar / ID: AAD76965994
+Phone: 9398476930
+Address: Village 179, Lucknow District
+District: Lucknow
+State: Bihar
+Pincode: 347183
+
+SECTION B — DISASTER DETAILS
+Category: earthquake
+Type of Damage: property_damage
+Date of Incident: 17-01-2026
+Brief Description: Our crops/property were severely damaged due to earthquake in Lucknow.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 13,198
+Bank Account: 20791470399
+IFSC Code: SBIN0003700
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Pooja Yadav
+Date: 08-07-2026

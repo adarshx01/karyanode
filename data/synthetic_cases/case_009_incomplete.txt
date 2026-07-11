@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0009
+
+Applicant Name: Suresh Gupta
+District: Lucknow
+Category: fire
+
+[FIELDS MISSING: Phone, Aadhaar ID, Amount, Bank Details]
+Damage Description: Property damaged
+
+Date: 01-07-2026

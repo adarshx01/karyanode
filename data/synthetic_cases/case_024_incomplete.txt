@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0024
+
+Applicant Name: Asha Singh
+District: Lucknow
+Category: cyclone
+
+[FIELDS MISSING: Phone, Aadhaar ID, Amount, Bank Details]
+Damage Description: Property damaged
+
+Date: 29-06-2026

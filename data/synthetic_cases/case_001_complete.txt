@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0001
+Date: 07-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Vikram Patel
+Father's Name: Sh. Seema Patel
+Aadhaar / ID: AAD90941190
+Phone: 9659928208
+Address: Village 195, Nashik District
+District: Nashik
+State: Bihar
+Pincode: 700823
+
+SECTION B — DISASTER DETAILS
+Category: landslide
+Type of Damage: property_damage
+Date of Incident: 15-02-2026
+Brief Description: Our crops/property were severely damaged due to landslide in Nashik.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 155,195
+Bank Account: 28521378543
+IFSC Code: SBIN0007366
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Vikram Patel
+Date: 04-07-2026

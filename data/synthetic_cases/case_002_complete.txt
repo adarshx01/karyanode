@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0002
+Date: 04-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Kavita Kumar
+Father's Name: Sh. Seema Kumar
+Aadhaar / ID: AAD84327297
+Phone: 9769792128
+Address: Village 94, Varanasi District
+District: Varanasi
+State: Bihar
+Pincode: 481945
+
+SECTION B — DISASTER DETAILS
+Category: flood
+Type of Damage: house_damage
+Date of Incident: 17-02-2026
+Brief Description: Our crops/property were severely damaged due to flood in Varanasi.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 135,790
+Bank Account: 36254479312
+IFSC Code: SBIN0005199
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Kavita Kumar
+Date: 04-07-2026

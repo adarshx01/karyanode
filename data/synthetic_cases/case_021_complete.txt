@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0021
+Date: 09-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Seema Sharma
+Father's Name: Sh. Naresh Sharma
+Aadhaar / ID: AAD15386701
+Phone: 9450447901
+Address: Village 169, Patna District
+District: Patna
+State: Bihar
+Pincode: 240271
+
+SECTION B — DISASTER DETAILS
+Category: flood
+Type of Damage: livelihood_loss
+Date of Incident: 12-05-2026
+Brief Description: Our crops/property were severely damaged due to flood in Patna.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 186,525
+Bank Account: 71647059790
+IFSC Code: SBIN0007925
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Seema Sharma
+Date: 07-07-2026

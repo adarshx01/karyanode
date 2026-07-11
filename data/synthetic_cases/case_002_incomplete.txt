@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0002
+
+Applicant Name: Mohan Kumar
+District: Nashik
+Category: cyclone
+
+[FIELDS MISSING: Phone, Aadhaar ID, Amount, Bank Details]
+Damage Description: Property damaged
+
+Date: 04-07-2026

@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0017
+Date: 05-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Priya Sharma
+Father's Name: Sh. Pooja Sharma
+Aadhaar / ID: AAD83221480
+Phone: 9269421796
+Address: Village 140, Lucknow District
+District: Lucknow
+State: Bihar
+Pincode: 472133
+
+SECTION B — DISASTER DETAILS
+Category: cyclone
+Type of Damage: injury
+Date of Incident: 10-06-2026
+Brief Description: Our crops/property were severely damaged due to cyclone in Lucknow.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 82,594
+Bank Account: 53920078453
+IFSC Code: SBIN0008000
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Priya Sharma
+Date: 07-07-2026

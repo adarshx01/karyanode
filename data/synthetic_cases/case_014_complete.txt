@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0014
+Date: 06-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Mohan Mishra
+Father's Name: Sh. Manju Mishra
+Aadhaar / ID: AAD14748182
+Phone: 9873381661
+Address: Village 125, Bhopal District
+District: Bhopal
+State: Bihar
+Pincode: 674046
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: house_damage
+Date of Incident: 09-04-2026
+Brief Description: Our crops/property were severely damaged due to fire in Bhopal.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 197,445
+Bank Account: 94244458251
+IFSC Code: SBIN0002392
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Mohan Mishra
+Date: 06-07-2026

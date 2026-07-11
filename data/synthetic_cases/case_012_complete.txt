@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0012
+Date: 09-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Rajan Singh
+Father's Name: Sh. Suresh Singh
+Aadhaar / ID: AAD71029695
+Phone: 9692270793
+Address: Village 164, Indore District
+District: Indore
+State: Bihar
+Pincode: 964395
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: injury
+Date of Incident: 21-05-2026
+Brief Description: Our crops/property were severely damaged due to fire in Indore.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 117,802
+Bank Account: 65605759862
+IFSC Code: SBIN0007540
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Rajan Singh
+Date: 07-07-2026

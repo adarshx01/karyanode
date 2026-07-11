@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0027
+Date: 05-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Naresh Yadav
+Father's Name: Sh. Geeta Yadav
+Aadhaar / ID: AAD70428372
+Phone: 9406180054
+Address: Village 51, Indore District
+District: Indore
+State: Bihar
+Pincode: 113514
+
+SECTION B — DISASTER DETAILS
+Category: flood
+Type of Damage: house_damage
+Date of Incident: 14-02-2026
+Brief Description: Our crops/property were severely damaged due to flood in Indore.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 70,009
+Bank Account: 13859816386
+IFSC Code: SBIN0005483
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Naresh Yadav
+Date: 06-07-2026

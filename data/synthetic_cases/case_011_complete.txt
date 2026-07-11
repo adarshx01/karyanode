@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0011
+Date: 08-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Mahesh Patel
+Father's Name: Sh. Geeta Patel
+Aadhaar / ID: AAD47416995
+Phone: 9853448807
+Address: Village 62, Patna District
+District: Patna
+State: Bihar
+Pincode: 460181
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: injury
+Date of Incident: 16-02-2026
+Brief Description: Our crops/property were severely damaged due to fire in Patna.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 38,436
+Bank Account: 64491310029
+IFSC Code: SBIN0006501
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Mahesh Patel
+Date: 05-07-2026

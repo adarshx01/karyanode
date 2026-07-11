@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0023
+Date: 06-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Vikram Verma
+Father's Name: Sh. Rajan Verma
+Aadhaar / ID: AAD69006445
+Phone: 9905798363
+Address: Village 140, Indore District
+District: Indore
+State: Bihar
+Pincode: 996722
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: house_damage
+Date of Incident: 15-01-2026
+Brief Description: Our crops/property were severely damaged due to fire in Indore.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 94,557
+Bank Account: 75567649048
+IFSC Code: SBIN0004322
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Vikram Verma
+Date: 04-07-2026

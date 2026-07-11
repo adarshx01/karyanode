@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0025
+Date: 05-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Geeta Tiwari
+Father's Name: Sh. Mohan Tiwari
+Aadhaar / ID: AAD19599528
+Phone: 9432917080
+Address: Village 170, Guntur District
+District: Guntur
+State: Madhya Pradesh
+Pincode: 642928
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: property_damage
+Date of Incident: 07-06-2026
+Brief Description: Our crops/property were severely damaged due to fire in Guntur.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 8,425
+Bank Account: 68714037383
+IFSC Code: SBIN0009346
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Geeta Tiwari
+Date: 09-07-2026

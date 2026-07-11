@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0013
+Date: 10-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Suresh Verma
+Father's Name: Sh. Rajan Verma
+Aadhaar / ID: AAD97644109
+Phone: 9331166920
+Address: Village 60, Lucknow District
+District: Lucknow
+State: Bihar
+Pincode: 116444
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: crop_damage
+Date of Incident: 28-05-2026
+Brief Description: Our crops/property were severely damaged due to fire in Lucknow.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 75,018
+Bank Account: 61931235142
+IFSC Code: SBIN0005051
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Suresh Verma
+Date: 08-07-2026

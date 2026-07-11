@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0030
+
+Applicant Name: Kavita Verma
+District: Kolhapur
+Category: flood
+
+[FIELDS MISSING: Phone, Aadhaar ID, Amount, Bank Details]
+Damage Description: Property damaged
+
+Date: 02-07-2026

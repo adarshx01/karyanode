@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0005
+
+Applicant Name: Arun Yadav
+District: Guntur
+Category: flood
+
+[FIELDS MISSING: Phone, Aadhaar ID, Amount, Bank Details]
+Damage Description: Property damaged
+
+Date: 19-06-2026

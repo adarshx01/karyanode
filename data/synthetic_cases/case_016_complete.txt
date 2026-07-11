@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0016
+Date: 09-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Naresh Joshi
+Father's Name: Sh. Suresh Joshi
+Aadhaar / ID: AAD32274605
+Phone: 9745541765
+Address: Village 101, Bhopal District
+District: Bhopal
+State: Bihar
+Pincode: 960338
+
+SECTION B — DISASTER DETAILS
+Category: cyclone
+Type of Damage: property_damage
+Date of Incident: 21-05-2026
+Brief Description: Our crops/property were severely damaged due to cyclone in Bhopal.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 138,664
+Bank Account: 36902859373
+IFSC Code: SBIN0009718
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Naresh Joshi
+Date: 05-07-2026

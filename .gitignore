@@ -1,0 +1,6 @@
+.venv/Lib/site-packages/pip/_internal/__pycache__/build_env.cpython-312.pyc
+.venv/Lib/site-packages/pip/_internal/metadata/__pycache__/pkg_resources.cpython-312.pyc
+.venv/Lib/site-packages/pip/_internal/__pycache__/pyproject.cpython-312.pyc
+.venv/
+core/__pycache__/
+*.pyc

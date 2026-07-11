@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0005
+Date: 06-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Priya Gupta
+Father's Name: Sh. Pooja Gupta
+Aadhaar / ID: AAD11725445
+Phone: 9300744281
+Address: Village 33, Patna District
+District: Patna
+State: Bihar
+Pincode: 691619
+
+SECTION B — DISASTER DETAILS
+Category: drought
+Type of Damage: property_damage
+Date of Incident: 25-01-2026
+Brief Description: Our crops/property were severely damaged due to drought in Patna.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 162,964
+Bank Account: 74343181924
+IFSC Code: SBIN0002456
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Priya Gupta
+Date: 05-07-2026

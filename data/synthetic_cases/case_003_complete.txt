@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0003
+Date: 09-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Seema Verma
+Father's Name: Sh. Sohan Verma
+Aadhaar / ID: AAD90477766
+Phone: 9471664211
+Address: Village 4, Mysuru District
+District: Mysuru
+State: Madhya Pradesh
+Pincode: 595252
+
+SECTION B — DISASTER DETAILS
+Category: landslide
+Type of Damage: house_damage
+Date of Incident: 21-04-2026
+Brief Description: Our crops/property were severely damaged due to landslide in Mysuru.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 111,515
+Bank Account: 18276214702
+IFSC Code: SBIN0002625
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Seema Verma
+Date: 09-07-2026

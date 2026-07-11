@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0004
+
+Applicant Name: Sohan Sharma
+Aadhaar / ID: AAD44872930
+Phone: 9534588989
+District (Form): Nashik
+District (Attachment): Lucknow  ← CONFLICT
+Category: landslide
+Amount: Rs. 51,274
+Date of Incident: 09-06-2026

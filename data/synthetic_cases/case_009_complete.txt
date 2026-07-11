@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0009
+Date: 05-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Geeta Gupta
+Father's Name: Sh. Arun Gupta
+Aadhaar / ID: AAD11532472
+Phone: 9734967585
+Address: Village 125, Bhopal District
+District: Bhopal
+State: Bihar
+Pincode: 635094
+
+SECTION B — DISASTER DETAILS
+Category: flood
+Type of Damage: house_damage
+Date of Incident: 26-04-2026
+Brief Description: Our crops/property were severely damaged due to flood in Bhopal.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 101,372
+Bank Account: 43614692330
+IFSC Code: SBIN0009699
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Geeta Gupta
+Date: 07-07-2026

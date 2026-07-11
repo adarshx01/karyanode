@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0026
+Date: 09-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Sunita Gupta
+Father's Name: Sh. Sohan Gupta
+Aadhaar / ID: AAD29474644
+Phone: 9472108735
+Address: Village 48, Indore District
+District: Indore
+State: Bihar
+Pincode: 789839
+
+SECTION B — DISASTER DETAILS
+Category: landslide
+Type of Damage: livelihood_loss
+Date of Incident: 07-02-2026
+Brief Description: Our crops/property were severely damaged due to landslide in Indore.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 135,330
+Bank Account: 23851478286
+IFSC Code: SBIN0001652
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Sunita Gupta
+Date: 05-07-2026

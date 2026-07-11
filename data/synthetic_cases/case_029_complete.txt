@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0029
+Date: 05-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Vikram Joshi
+Father's Name: Sh. Rajan Joshi
+Aadhaar / ID: AAD26899843
+Phone: 9788375669
+Address: Village 8, Lucknow District
+District: Lucknow
+State: Bihar
+Pincode: 399369
+
+SECTION B — DISASTER DETAILS
+Category: fire
+Type of Damage: livestock_loss
+Date of Incident: 05-06-2026
+Brief Description: Our crops/property were severely damaged due to fire in Lucknow.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 28,874
+Bank Account: 10878893003
+IFSC Code: SBIN0002227
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Vikram Joshi
+Date: 05-07-2026

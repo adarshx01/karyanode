@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0024
+Date: 05-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Vikram Tiwari
+Father's Name: Sh. Kavita Tiwari
+Aadhaar / ID: AAD67722754
+Phone: 9917765725
+Address: Village 156, Lucknow District
+District: Lucknow
+State: Bihar
+Pincode: 227544
+
+SECTION B — DISASTER DETAILS
+Category: flood
+Type of Damage: livestock_loss
+Date of Incident: 06-05-2026
+Brief Description: Our crops/property were severely damaged due to flood in Lucknow.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 13,826
+Bank Account: 94856735015
+IFSC Code: SBIN0004969
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Vikram Tiwari
+Date: 05-07-2026

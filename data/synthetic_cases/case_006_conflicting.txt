@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0006
+
+Applicant Name: Sohan Verma
+Aadhaar / ID: AAD98632306
+Phone: 9561059421
+District (Form): Guntur
+District (Attachment): Vijayawada  ← CONFLICT
+Category: cyclone
+Amount: Rs. 120,824
+Date of Incident: 01-07-2026

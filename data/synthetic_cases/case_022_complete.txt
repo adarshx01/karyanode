@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0022
+Date: 10-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Naresh Mishra
+Father's Name: Sh. Geeta Mishra
+Aadhaar / ID: AAD37164016
+Phone: 9730695259
+Address: Village 197, Kolhapur District
+District: Kolhapur
+State: Karnataka
+Pincode: 674480
+
+SECTION B — DISASTER DETAILS
+Category: flood
+Type of Damage: livestock_loss
+Date of Incident: 16-04-2026
+Brief Description: Our crops/property were severely damaged due to flood in Kolhapur.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 127,815
+Bank Account: 52421046276
+IFSC Code: SBIN0003138
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Naresh Mishra
+Date: 10-07-2026

@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0002
+
+Applicant Name: Naresh Sharma
+Aadhaar / ID: AAD20001752
+Phone: 9665202211
+District (Form): Mysuru
+District (Attachment): Lucknow  ← CONFLICT
+Category: drought
+Amount: Rs. 16,589
+Date of Incident: 22-04-2026

@@ -1,0 +1,12 @@
+DISASTER RELIEF APPLICATION
+=============================
+Application: APP-2025-0023
+
+Applicant Name: Geeta Kumar
+Aadhaar / ID: AAD90327397
+Phone: 9172289800
+District (Form): Vijayawada
+District (Attachment): Patna  ← CONFLICT
+Category: fire
+Amount: Rs. 44,754
+Date of Incident: 01-07-2026

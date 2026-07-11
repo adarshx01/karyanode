@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0006
+Date: 09-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Dinesh Singh
+Father's Name: Sh. Kavita Singh
+Aadhaar / ID: AAD10090743
+Phone: 9726593162
+Address: Village 79, Guntur District
+District: Guntur
+State: Andhra Pradesh
+Pincode: 505538
+
+SECTION B — DISASTER DETAILS
+Category: cyclone
+Type of Damage: house_damage
+Date of Incident: 08-02-2026
+Brief Description: Our crops/property were severely damaged due to cyclone in Guntur.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 30,766
+Bank Account: 58669491545
+IFSC Code: SBIN0005693
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Dinesh Singh
+Date: 06-07-2026

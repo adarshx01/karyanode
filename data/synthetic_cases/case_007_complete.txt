@@ -1,0 +1,32 @@
+DISTRICT DISASTER RELIEF APPLICATION FORM
+==========================================
+Application No: APP-2025-0007
+Date: 09-07-2026
+
+SECTION A — APPLICANT DETAILS
+Name: Mahesh Tiwari
+Father's Name: Sh. Pooja Tiwari
+Aadhaar / ID: AAD36860333
+Phone: 9120590775
+Address: Village 24, Lucknow District
+District: Lucknow
+State: Bihar
+Pincode: 923652
+
+SECTION B — DISASTER DETAILS
+Category: drought
+Type of Damage: property_damage
+Date of Incident: 17-02-2026
+Brief Description: Our crops/property were severely damaged due to drought in Lucknow.
+
+SECTION C — FINANCIAL DETAILS
+Amount Requested: Rs. 76,450
+Bank Account: 30965009992
+IFSC Code: SBIN0007948
+Bank Name: State Bank of India
+
+SECTION D — DECLARATION
+I hereby declare that all the above information is correct to the best of my knowledge.
+
+Signature: Mahesh Tiwari
+Date: 06-07-2026
