@@ -1,0 +1,39 @@
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Data / outputs
+backend/data/queue/*
+backend/data/outputs/*
+backend/data/synthetic_cases/*
+!backend/data/**/.gitkeep
+
+# Logs
+*.log
